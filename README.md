@@ -5,6 +5,11 @@
 > **Do not deploy it. Do not make it public. Do not use it against anyone.**
 > Capturing another person's login details is illegal and harmful. The author
 > states this is for education purposes and must not be misused.
+>
+> **This is a highly sensitive private repository.** As a safeguard it is kept
+> private so that no one can misuse it, and it is intended for **local
+> educational use only** — to study and demonstrate how phishing works. It must
+> **never be put live** or hosted on a public server.
 
 ## What this is
 
@@ -42,5 +47,6 @@ it dangerous to host at all:
 
 ## Status
 
-Archived as an educational example only. Not maintained, not for deployment,
-and must stay private.
+Archived as an educational example only. Highly sensitive and private. Not
+maintained, for local study only, never to be deployed live, and must stay
+private.
